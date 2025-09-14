@@ -19,7 +19,7 @@ section {
 .box-container:hover {
   border: solid;
   border-color: var(--green-base);
-}
+} 
 .box-container::before {
   content: "";
   background-image: url("image_3.png");
@@ -46,4 +46,44 @@ a:link {
 }
 ul {
   padding-left: 0px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  section {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .flex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .col {
+    width: 100%;
+    max-width: 90%;
+    margin: 16px 0;
+  }
+
+  .box-container {
+    width: 100%;
+    height: auto;
+    margin: 16px 0;
+    padding: 12px;
+  }
+
+  .card-text {
+    padding: 16px;
+    gap: 8px;
+  }
+
+  ul.flex {
+    gap: 4px;
+  }
+
+  .list-item {
+    padding: 4px 6px;
+    font-size: 0.9rem;
+  }
 }
